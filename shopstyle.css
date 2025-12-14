@@ -1,0 +1,93 @@
+html, body {
+    margin: 0;
+    padding: 0;
+} 
+
+.foto {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+    z-index: -1; 
+    transform: translateZ(0);
+}
+.per {
+    color: #d6d6d6;
+}
+.txt {
+    position: absolute;
+    top: 500px;
+    left: 80px;
+    z-index: 2000;
+    font-size: larger;
+    color: #ff0000;
+}
+
+.cont{
+    max-width: 800px;
+    margin: auto;
+    width: 100%;
+    z-index: 100;
+}
+
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    box-shadow: 0 4px hsl(0, 4%, 15% / 10%);
+}
+
+.naf {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 0;
+}
+
+.logo {
+    font-size: 1.1rem;
+    color: #d6d6d6;
+    font-weight: 400;
+}
+#cart-icon {
+    font-size: 1.8rem;
+    cursor: pointer;
+    color: #d6d6d6;
+    position: fixed;     
+    top: 27px;           
+    right: calc(23% + 1px); 
+}
+
+.sect {
+    padding: 40rem 0 3rem;
+}
+
+.section-title {
+    font-size: 1.5rem;
+    font-weight: 600;
+    text-align: center;
+    color: #ff0000;
+    margin-bottom: 1.5rem;
+}
+.shop {
+    margin-top: 2rem;
+}
+.shop-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, auto));
+    gap: 2.5rem;
+}
+.product-boxx {
+    position: relative;
+    transition: 0.4s;
+
+}
+.product-boxx:hover {
+    padding: 30px;
+    border: 4px solid #d6d6d6;
+   
+}
